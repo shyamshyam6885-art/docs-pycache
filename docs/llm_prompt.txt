@@ -1,0 +1,4 @@
+We have WiFi scans with fields: time, label, lat, lon, ssid, bssid, signal.
+Summary counts: {'96%': 1}
+Example weak points: []
+Suggest 3 router placement strategies to maximize campus coverage, taking into account obstacles, antenna height, user density, and low-cost improvements first.

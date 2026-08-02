@@ -1,0 +1,7 @@
+time,label,lat,lon,ssid,bssid,signal
+2026-08-02T04:24:29.154690,home,,,Hotspot,9a:3c:39:01:0e:1d,85%
+2026-08-02T04:25:15.401600,Library,,,Hotspot,9a:3c:39:01:0e:1d,87%
+2026-08-02T04:25:50.768754,CSE Block,,,Hotspot,9a:3c:39:01:0e:1d,86%
+2026-08-02T04:26:10.094850,CSD Block,,,Hotspot,9a:3c:39:01:0e:1d,85%
+2026-08-02T04:26:32.240974,CSM block,,,Hotspot,9a:3c:39:01:0e:1d,88%
+2026-08-02T04:28:52.456857,KIET CAMPUS WIFI,17.83333,79.08333,Hotspot,9a:3c:39:01:0e:1d,87%

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campus-wifi-strength-mapping"
+version = "0.1.0"
+description = "Campus WiFi signal mapping, heatmap visualization, and router placement support tools."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "folium",
+  "scikit-learn",
+]
+authors = [
+  { name = "Campus WiFi Project" },
+]
+keywords = ["wifi", "heatmap", "networking", "signal", "tkinter"]
+license = "MIT"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+]
+
+[project.scripts]
+wifi-map = "src.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src"]
